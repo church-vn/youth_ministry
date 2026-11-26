@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eaf0f6">
+  <meta property="og:image" content="img/bridge_3_preview.jpg">
+  <meta property="og:image:alt" content="МОСТ · Остановка 3: Дверь закрыта">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="img/bridge_3_preview.jpg">
+  <meta name="description" content="План МОСТа на 28 ноября 2026 года. Остановка 3: Дверь закрыта — разговор о вере, выборе и том, что мы строим, когда никто не верит.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="МОСТ · Остановка 3: Дверь закрыта">
+  <meta property="og:description" content="План мероприятия, расписание, ответственные и сценарий дискуссии. 28 ноября, 17:00.">
+  <title>МОСТ · Остановка 3: Дверь закрыта</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #edf2f7;
+      --bg-soft: #e5edf5;
+      --card: rgba(255, 255, 255, .82);
+      --card-2: rgba(232, 240, 248, .82);
+      --line: rgba(47, 83, 119, .18);
+      --text: #203d5d;
+      --muted: #61778e;
+      --gold: #315d87;
+      --gold-soft: rgba(91, 135, 177, .12);
+      --blue: #426d98;
+      --radius: 18px;
+      --shadow: 0 18px 50px rgba(0, 0, 0, .18);
+    }
+    
+    * {
+      box-sizing: border-box;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    body {
+      margin: 0;
+      min-width: 320px;
+      background: radial-gradient(ellipse at 8% 0%, rgba(123, 164, 204, .24), transparent 34rem), radial-gradient(ellipse at 100% 35%, rgba(174, 199, 222, .32), transparent 38rem), linear-gradient(180deg, #f4f6f8 0%, #e8eff6 52%, #dfe9f3 100%);
+      color: var(--text);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    
+    a {
+      color: inherit;
+    }
+    
+    .page {
+      width: min(100% - 40px, 920px);
+      margin: 0 auto;
+      padding: 38px 0 64px;
+    }
+    
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(28px, 6vw, 58px);
+      border: 1px solid rgba(49, 93, 135, .24);
+      border-radius: 26px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, .96), rgba(229, 239, 248, .96));
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+    
+    .hero:before,
+    .hero:after {
+      content: "";
+      position: absolute;
+      width: 190px;
+      height: 190px;
+      border: 1px solid rgba(49, 93, 135, .13);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    
+    .hero:before {
+      top: -118px;
+      left: -76px;
+    }
+    
+    .hero:after {
+      right: -78px;
+      bottom: -132px;
+      width: 250px;
+      height: 250px;
+    }
+    
+    .eyebrow {
+      position: relative;
+      z-index: 1;
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    
+    h1 {
+      position: relative;
+      z-index: 1;
+      margin: 12px 0 8px;
+      font-size: clamp(34px, 7vw, 58px);
+      line-height: 1.06;
+      letter-spacing: -.045em;
+    }
+    
+    .hero-subtitle {
+      position: relative;
+      z-index: 1;
+      max-width: 650px;
+      margin: 0 auto;
+      color: #526e8b;
+      font-size: clamp(15px, 2.4vw, 18px);
+    }
+    
+    .hero-meta {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 25px;
+    }
+    
+    .pill {
+      padding: 7px 13px;
+      border: 1px solid rgba(216, 183, 121, .25);
+      border-radius: 999px;
+      background: rgba(91, 135, 177, .10);
+      color: #315d87;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    
+    .intro {
+      max-width: 720px;
+      margin: 24px auto 0;
+      color: var(--muted);
+      text-align: center;
+    }
+    
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin: 26px 0 34px;
+    }
+    
+    .nav a {
+      padding: 8px 13px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: #486783;
+      text-decoration: none;
+      font-size: 12px;
+      transition: .2s ease;
+    }
+    
+    .nav a:hover {
+      border-color: rgba(49, 93, 135, .4);
+      color: var(--gold);
+    }
+    
+    section {
+      margin-top: 42px;
+      scroll-margin-top: 20px;
+    }
+    
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 17px;
+    }
+    
+    .section-kicker {
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    
+    h2 {
+      margin: 4px 0 0;
+      font-size: clamp(23px, 4vw, 30px);
+      line-height: 1.2;
+      letter-spacing: -.03em;
+    }
+    
+    h3 {
+      margin: 0 0 7px;
+      font-size: 17px;
+      line-height: 1.35;
+    }
+    
+    p {
+      margin: 7px 0;
+    }
+    
+    .muted {
+      color: var(--muted);
+    }
+    
+    .small {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    
+    .card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--card);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+    }
+    
+    .card + .card {
+      margin-top: 12px;
+    }
+    
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    
+    .info-card {
+      padding: 17px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--card-2);
+    }
+    
+    .info-card .label {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    
+    .info-card strong {
+      color: var(--text);
+      font-size: 15px;
+    }
+    
+    .timeline {
+      position: relative;
+      display: grid;
+      gap: 10px;
+    }
+    
+    .item {
+      display: grid;
+      grid-template-columns: 118px minmax(0, 1fr);
+      gap: 18px;
+      padding: 17px 19px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--card);
+    }
+    
+    .item.featured {
+      border-color: rgba(216, 183, 121, .28);
+      background: linear-gradient(110deg, rgba(216, 183, 121, .09), rgba(25, 39, 52, .94) 38%);
+    }
+    
+    .time {
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    
+    .item h3 {
+      margin: 0 0 4px;
+    }
+    
+    .leader {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 9px;
+    }
+    
+    .tag {
+      padding: 4px 9px;
+      border-radius: 7px;
+      background: rgba(91, 135, 177, .12);
+      color: #315d87;
+      font-size: 11px;
+    }
+    
+    .note {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-left: 2px solid var(--gold);
+      border-radius: 0 10px 10px 0;
+      background: var(--gold-soft);
+      color: #496783;
+      font-size: 13px;
+    }
+    
+    .role-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    
+    .role {
+      padding: 14px 15px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--card-2);
+    }
+    
+    .role strong {
+      display: block;
+      margin-bottom: 3px;
+      font-size: 13px;
+    }
+    
+    .role span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    
+    .pending {
+      color: var(--gold) !important;
+    }
+    
+    .dress {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    
+    .dress-mark {
+      display: grid;
+      flex: 0 0 54px;
+      width: 54px;
+      height: 54px;
+      place-items: center;
+      border: 1px solid rgba(216, 183, 121, .3);
+      border-radius: 15px;
+      background: var(--gold-soft);
+      color: var(--gold);
+      font-size: 24px;
+    }
+    
+    .quote {
+      margin: 0;
+      padding: 18px 20px;
+      border-left: 2px solid var(--gold);
+      border-radius: 0 14px 14px 0;
+      background: rgba(216, 183, 121, .07);
+      color: #294968;
+    }
+    
+    .script-block {
+      margin-top: 12px;
+      padding: 17px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, .48);
+    }
+    
+    .script-block .step {
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    
+    .scripture {
+      color: var(--blue);
+      font-weight: 700;
+    }
+    
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    
+    li {
+      margin: 5px 0;
+    }
+    
+    .question {
+      margin-top: 10px;
+      padding: 16px;
+      border: 1px solid rgba(141, 184, 200, .17);
+      border-radius: 13px;
+      background: rgba(224, 236, 247, .72);
+    }
+    
+    .question b {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--blue);
+      font-size: 11px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    
+    details {
+      margin-top: 10px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: rgba(255, 255, 255, .78);
+    }
+    
+    summary {
+      padding: 14px 16px;
+      cursor: pointer;
+      color: #294968;
+      font-weight: 650;
+      list-style: none;
+    }
+    
+    summary::-webkit-details-marker {
+      display: none;
+    }
+    
+    summary:after {
+      content: "+";
+      float: right;
+      color: var(--gold);
+      font-size: 19px;
+      line-height: 1;
+    }
+    
+    details[open] summary:after {
+      content: "−";
+    }
+    
+    .details-content {
+      padding: 0 16px 16px;
+      color: #5a7188;
+    }
+    
+    .checklist {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 16px;
+    }
+    
+    .checklist div {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--line);
+      color: #506b85;
+      font-size: 13px;
+    }
+    
+    .checklist div:before {
+      content: "•";
+      margin-right: 9px;
+      color: var(--gold);
+    }
+    
+    .closing {
+      margin-top: 42px;
+      text-align: center;
+    }
+    
+    .closing blockquote {
+      margin: 0;
+      color: #294968;
+      font-size: clamp(17px, 3vw, 21px);
+      font-weight: 500;
+    }
+    
+    .closing cite {
+      display: block;
+      margin-top: 8px;
+      color: var(--gold);
+      font-size: 12px;
+      font-style: normal;
+    }
+    
+    footer {
+      margin-top: 35px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: #72879b;
+      text-align: center;
+      font-size: 11px;
+    }
+    
+    @media (max-width: 620px) {
+      .page {
+        width: min(100% - 26px, 920px);
+        padding: 18px 0 42px;
+      }
+      .hero {
+        border-radius: 20px;
+        padding: 31px 20px;
+      }
+      .intro {
+        font-size: 13px;
+      }
+      section {
+        margin-top: 32px;
+      }
+      .section-head {
+        display: block;
+      }
+      .grid,
+      .role-list,
+      .checklist {
+        grid-template-columns: 1fr;
+      }
+      .item {
+        grid-template-columns: 1fr;
+        gap: 5px;
+        padding: 15px;
+      }
+      .time {
+        font-size: 12px;
+      }
+      .card {
+        padding: 16px;
+      }
+      .nav {
+        gap: 6px;
+        margin: 20px 0 28px;
+      }
+      .nav a {
+        padding: 7px 10px;
+        font-size: 11px;
+      }
+      .dress {
+        align-items: flex-start;
+      }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *,
+      *:before,
+      *:after {
+        transition-duration: .01ms !important;
+      }
+    }
+    /* Светлая бумажная палитра МОСТа: молочный фон и чернильно-синий деним */
+    
+    body {
+      color: #203d5d;
+    }
+    
+    .hero {
+      border-color: rgba(49, 93, 135, .22);
+      background: linear-gradient(135deg, rgba(255, 255, 255, .97), rgba(229, 239, 248, .97));
+    }
+    
+    .hero-subtitle,
+    .muted,
+    .small {
+      color: #607890;
+    }
+    
+    .pill {
+      border-color: rgba(49, 93, 135, .2);
+      background: rgba(91, 135, 177, .09);
+      color: #315d87;
+    }
+    
+    .nav a {
+      border-color: rgba(49, 93, 135, .18);
+      color: #456783;
+      background: rgba(255, 255, 255, .35);
+    }
+    
+    .card,
+    .item,
+    details {
+      background: rgba(255, 255, 255, .78);
+      border-color: rgba(49, 93, 135, .15);
+      box-shadow: 0 10px 28px rgba(48, 76, 105, .06);
+    }
+    
+    .info-card,
+    .role {
+      background: rgba(229, 238, 247, .72);
+      border-color: rgba(49, 93, 135, .14);
+    }
+    
+    .item.featured {
+      border-color: rgba(49, 93, 135, .3);
+      background: linear-gradient(110deg, rgba(113, 153, 190, .13), rgba(255, 255, 255, .9) 58%);
+    }
+    
+    .tag {
+      background: rgba(91, 135, 177, .12);
+      color: #315d87;
+    }
+    
+    .note,
+    .quote {
+      background: rgba(91, 135, 177, .09);
+      color: #3e5e7d;
+      border-left-color: #426d98;
+    }
+    
+    .script-block {
+      background: rgba(255, 255, 255, .45);
+      border-color: rgba(49, 93, 135, .14);
+    }
+    
+    .question {
+      background: rgba(224, 236, 247, .72);
+      border-color: rgba(66, 109, 152, .18);
+    }
+    
+    summary {
+      color: #294968;
+    }
+    
+    .details-content {
+      color: #5a7188;
+    }
+    
+    .checklist div {
+      color: #506b85;
+      border-bottom-color: rgba(49, 93, 135, .12);
+    }
+    
+    .closing blockquote {
+      color: #294968;
+    }
+    
+    footer {
+      border-top-color: rgba(49, 93, 135, .16);
+      color: #72879b;
+    }
+    
+    .dress-mark {
+      border-color: rgba(49, 93, 135, .22);
+      background: rgba(91, 135, 177, .10);
+      color: #315d87;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="eyebrow">Молодёжная встреча · МОСТ</div>
+      <h1>ДВЕРЬ<br>ЗАКРЫТА</h1>
+      <p class="hero-subtitle">Остановка 3 · Разговор о том, что мы строим, когда никто не верит</p>
+      <div class="hero-meta">
+        <span class="pill">Суббота, 28 ноября 2026</span>
+        <span class="pill">Начало в 17:00</span>
+        <span class="pill">Аудитория: 16–22 года</span>
+      </div>
+    </header>
+    <p class="intro">Вечер общения, настольных игр и творчества. А в центре — честный разговор о вере, выборе и том, на что мы опираемся, когда окружающие этого не понимают.</p>
+    <nav class="nav" aria-label="Навигация по плану">
+      <a href="#schedule">Расписание</a><a href="#team">Команда</a><a href="#dress">Дресс-код</a><a href="#discussion">Дискуссия</a><a href="#moderators">Модераторам</a>
+    </nav>
+
+    <section id="schedule">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">План вечера</div>
+          <h2>Расписание мероприятия</h2></div><span class="small">28 ноября · суббота</span></div>
+      <div class="timeline">
+        <article class="item">
+          <div class="time">15:00</div>
+          <div>
+            <h3>Декор в зале</h3>
+            <p class="muted">Украшение залов. Техническая подготовка</p>
+          </div>
+        </article>
+        <article class="item">
+          <div class="time">16:00</div>
+          <div>
+            <h3>Общий сбор и молитва</h3>
+            <p class="muted">Общий сбор вместе с командой из Петрозаводска. Молитва о мероприятии.</p>
+          </div>
+        </article>
+        <article class="item">
+          <div class="time">16:20</div>
+          <div>
+            <h3>Встреча гостей</h3>
+            <p class="leader">Катя Цаплина · Соня Павлова</p>
+            <p class="muted">Начать встречать гостей.</p>
+          </div>
+        </article>
+        <article class="item featured">
+          <div class="time">17:00</div>
+          <div>
+            <h3>Приветствие и знакомство с пространством</h3>
+            <p class="leader">Ведущая: Ксюша Ц.</p>
+            <p class="muted">Объявить о фотографе, двух залах, чае, играх и о том, что ожидает гостей в этот вечер.</p>
+          </div>
+        </article>
+        <article class="item">
+          <div class="time">17:05–18:00</div>
+          <div>
+            <h3>Настольные игры</h3>
+            <p class="muted">Играем за разными столами в двух залах.</p>
+            <div class="tag-row"><span class="tag">Взрывные котята</span><span class="tag">Котем</span><span class="tag">Ticket to Ride</span><span class="tag">Бум-бум</span><span class="tag">Свинтус</span><span class="tag">Шакал</span><span class="tag">Эволюция</span><span class="tag">Бункер</span><span class="tag">Мемы</span></div>
+          </div>
+        </article>
+        <article class="item">
+          <div class="time">18:00–18:20</div>
+          <div>
+            <h3>Творчество</h3>
+            <p class="leader">Петрозаводск · модерирует Саня Андронов</p>
+          </div>
+        </article>
+        <article class="item featured">
+          <div class="time">18:20–19:00</div>
+          <div>
+            <h3>Разговор за столами · «Дверь закрыта»</h3>
+            <p class="leader">Ведущий со сцены: Саня Андронов</p>
+            <p class="muted">Ведущий задаёт направление, затем общение и дискуссия продолжаются за столами с модераторами.</p>
+            <div class="tag-row"><span class="tag">Бытие 6:5–8</span><span class="tag">Бытие 7:16</span><span class="tag">3 факта</span><span class="tag">3 вопроса</span></div>
+          </div>
+        </article>
+        <article class="item">
+          <div class="time">19:00</div>
+          <div>
+            <h3>Завершение вечера</h3>
+            <p class="muted">Поблагодарить гостей и пригласить на Адвент в воскресенье в 17:00. Вся информация — в канале.</p>
+          </div>
+        </article>
+        <article class="item">
+          <div class="time">19:00–19:20</div>
+          <div>
+            <h3>Свободное общение</h3>
+            <p class="muted">Болталка, чай и общение.</p>
+          </div>
+        </article>
+        <article class="item">
+          <div class="time">19:20</div>
+          <div>
+            <h3>Уборка</h3></div>
+        </article>
+      </div>
+      <!-- <div class="note"><strong>Уточнить тайминг:</strong> в общем расписании на дискуссию заложено 40 минут (18:20–19:00), а в сценарии самой дискуссии указан жёсткий формат 20–30 минут. Стоит согласовать, как использовать оставшееся время.</div> -->
+    </section>
+
+    <section id="team">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Подготовка и ответственность</div>
+          <h2>Команда мероприятия</h2></div>
+      </div>
+      <div class="grid">
+        <div class="info-card"><span class="label">Посты в канал</span><strong>Среда — Карина</strong>
+          <p class="small">Четверг или пятница — Аня К.</p>
+        </div>
+        <div class="info-card"><span class="label">Афиша / постер</span><strong>Соня</strong></div>
+        <div class="info-card"><span class="label">Музыка / медиа</span><strong>Соня Павлова</strong>
+          <p class="small">Андронов А. — возможно, вместо Андрея, который заболел.</p>
+        </div>
+        <div class="info-card"><span class="label">Фото / медиаконтент</span><strong>Дима С.</strong></div>
+        <div class="info-card"><span class="label">Столы, чай, кофе, печенье</span><strong>Вика Г. · Оля Т.</strong>
+          <p class="small">Подготовить две точки: одну в зале, одну в кафе.</p>
+        </div>
+        <div class="info-card"><span class="label">Встреча гостей с 16:20</span><strong>Катя Ц. · Соня П.</strong></div>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <h3>Модераторы за столами</h3>
+        <div class="role-list">
+          <div class="role"><strong>Катя Цаплина</strong><span>Модератор дискуссии</span></div>
+          <div class="role"><strong>Оля Толстик</strong><span>Модератор дискуссии</span></div>
+          <div class="role"><strong>Саня Андронов</strong><span class="pending">Уточнить участие / распределение</span></div>
+          <div class="role"><strong>Ксюша Барсук</strong><span>Модератор дискуссии</span></div>
+          <div class="role"><strong>Кто-то из Петрозаводска</strong><span class="pending">Возможно, присоединится</span></div>
+          <div class="role"><strong>Ксюша Ц.</strong><span>Ведущая общего вечера</span></div>
+        </div>
+        <p class="small" style="margin-top:13px">В главном зале планируется 4 стола по 8–10 человек. Ведущий с микрофоном задаёт тему, модераторы поддерживают разговор за столами.</p>
+      </div>
+    </section>
+
+    <section id="dress">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Образ вечера</div>
+          <h2>Дресс-код: много джинсы</h2></div>
+      </div>
+      <div class="card dress">
+        <div class="dress-mark">✦</div>
+        <div>
+          <h3>Джинса, много джинсы</h3>
+          <p class="muted">Можно дополнить образ белой футболкой. Тот, кто придёт в наибольшем количестве джинсы, получит приз.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="discussion">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Сценарий для ведущего</div>
+          <h2>Остановка 3 · «Дверь закрыта»</h2></div>
+      </div>
+      <div class="card">
+        <div class="grid">
+          <div class="info-card"><span class="label">Аудитория</span><strong>16–22 года</strong></div>
+          <div class="info-card"><span class="label">Формат</span><strong>Дискуссия за столами</strong></div>
+          <div class="info-card"><span class="label">Продолжительность сценария</span><strong>35–40 минут</strong></div>
+          <div class="info-card"><span class="label">Ведущий с микрофоном</span><strong>Андронов Александр</strong></div>
+        </div>
+        <div class="note"><strong>Главная мысль:</strong> Ной строил то, что выглядело безумием, потому что верил тому, чего ещё не видел. Это разговор не о страхе перед потопом, а о том, во что человек вкладывает жизнь, если никто вокруг не верит в то же, что и он.</div>
+      </div>
+
+      <div class="script-block">
+        <div class="step">Контекст для ведущего</div>
+        <h3>Что важно держать в фокусе</h3>
+        <p>Мир вокруг жил «как обычно» и не заметил, как дверь закрылась. Кто-то строит, кто-то смеётся, а дверь в итоге закрывает не человек, а Бог. Для неверующих ребят это разговор не про «погибнешь в потопе», а про «во что ты вкладываешь свою жизнь, если никто вокруг не верит в то же, что ты.</p>
+      </div>
+
+      <div class="script-block">
+        <div class="step">01 · Вход · 2–3 минуты</div>
+        <h3>Начало с воображаемой ситуации</h3>
+        <blockquote class="quote">«Представьте: кто-то из ваших знакомых прямо сейчас строит во дворе огромный корабль. Не лодку — корабль. И говорит, что скоро всё затопит. Вы что подумаете?»</blockquote>
+        <p> Реакции зала и все такое. Скорее всего, прозвучит: «псих», «секта», «жалко его».</p>
+        <blockquote class="quote" style="margin-top:10px">«Сегодня текст ровно про это. Человек строил корабль там, где не было воды. Сто лет. И мир вокруг думал, что он безумец».</blockquote>
+      </div>
+
+      <div class="script-block">
+        <div class="step">02 · Текст · около 3 минут</div>
+        <h3>Прочитать по столам</h3>
+        <p class="scripture">Бытие 6:5–8</p>
+        <p>И увидел Господь, что велико развращение человеков на земле, и что все мысли и помышления сердца их были зло во всякое время. И раскаялся Господь, что создал человека на земле, и восскорбел в сердце Своём. И сказал Господь: истреблю с лица земли человеков, которых Я сотворил... Но Ной обрёл благодать пред очами Господа.</p>
+        <p class="scripture" style="margin-top:13px">Бытие 7:16</p>
+        <p>«И вошли... и затворил Господь за ним».</p>
+        <p class="small">Модератор за столом предлагает ребятам зачитать текст.</p>
+      </div>
+
+      <div class="script-block script-block" style="display:none"></div>
+      <div class="script-block">
+        <div class="step">03 · Три факта, которые цепляют · около 3 минут</div>
+        <h3>Сначала — наблюдения, без большой дискуссии</h3>
+        <p class="muted">Можно спросить, какие интересные факты ребята заметили в тексте. Если ответы забегают вперёд, мягко верни разговор к наблюдениям.</p>
+        <div class="question"><b>Факт 1</b>Ной строил ковчег около 100 лет — и за всё это время не было ни одного доказательства, что потоп будет. Он верил слову, а не прогнозу погоды.</div>
+        <div class="question"><b>Факт 2</b>В тексте сказано: «затворил Господь ковчег за ним». Не Ной закрыл дверь. Бог. Человек строил — Бог закрыл.</div>
+        <div class="question"><b>Факт 3</b>Перед потопом люди делали что-то «обычное»: ели, пили, женились, выходили замуж. Но Библия говорит, что земля наполнилась развращением.</div>
+      </div>
+
+      <div class="script-block">
+        <div class="step">04 · Вопросы для дискуссии · 15–20 минут</div>
+        <h3>Только три вопроса</h3>
+        <div class="question"><b>Вопрос 1</b>«Что должно было происходить в голове у Ноя, чтобы сто лет строить корабль, когда все вокруг смеются? Вы бы смогли?»
+          <p class="small">Дать прозвучать разным ответам: «нет», «только если реально слышал Бога», «это фанатизм». Не спорить. Можно спросить: «Интересно. А чем вера отличается от фанатизма?» — и слушать.</p>
+        </div>
+        <div class="question"><b>Вопрос 2</b>«Дверь закрыл Бог, а не Ной. Что это меняет? Кто на самом деле решает, когда “поздно”?»
+          <p class="small">Не подсказывать выводы. Дать участникам самим поразмышлять о том, что не всё находится под контролем человека.</p>
+        </div>
+        <div class="question"><b>Вопрос 3 · финальный</b>«Если “ковчег” — это не корабль, а то, что спасает тебя по-настоящему, — что это для тебя сейчас? Не вслух. Просто для себя».
+          <p class="small">Сделать паузу. Не комментировать. Переходим к завершению.</p>
+        </div>
+      </div>
+
+      <div class="script-block">
+        <div class="step">05 · Завершение · 1–2 минуты</div>
+        <h3>Короткий итог</h3>
+        <blockquote class="quote">«Самое странное в этой истории — не потоп. А то, что дверь закрыл Бог. Не люди решили, кто спасётся. Не Ной решал, кого пустить. Бог закрыл — и после этого было уже поздно. Это не про страх. Это про то, что у выбора есть последствия, и не всё в наших руках».</blockquote>
+        <p style="margin-top:12px">«Спасибо, что были честны. Приходите на следующие МОСТы, вся информация — в канале».</p>
+      </div>
+    </section>
+
+    <section id="moderators">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Памятка команде</div>
+          <h2>Подсказки модераторам</h2></div>
+      </div>
+      <div class="card">
+        <div class="checklist">
+          <div>Уложись в тайминг.</div>
+          <div>Лучше закончить на пике, чем затянуть.</div>
+          <div>Меньше говори — больше слушай.</div>
+          <div>Твоя роль: вопрос и пауза.</div>
+          <div>Не исправляй ответы.</div>
+          <div>Спрашивай: «А почему ты так думаешь?»</div>
+          <div>Если кто-то молчит: «Можно просто слушать, это тоже участие».</div>
+          <div>Если разговор ушёл в сторону: «Как это связано с вопросом про дверь?»</div>
+        </div>
+        <details>
+          <summary>Если прозвучит: «Это жестоко — топить людей»</summary>
+          <div class="details-content">Не защищайся и не пытайся сразу спорить. Ответь: «Хороший вопрос. А что, по-твоему, должно было быть вместо этого?» — и выслушай.</div>
+        </details>
+        <details>
+          <summary>Если участники называют веру фанатизмом</summary>
+          <div class="details-content">Не спорь с первой реакцией. Спроси: «Интересно. А чем вера отличается от фанатизма?» Затем дай группе время подумать.</div>
+        </details>
+        <details>
+          <summary>Если кто-то не хочет говорить</summary>
+          <div class="details-content">Скажи: «Можно просто слушать, это тоже участие». Не заставляй человека отвечать.</div>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Перед началом</div>
+          <h2>Короткий чек-лист подготовки</h2></div>
+      </div>
+      <div class="card">
+        <div class="checklist">
+          <div>Декор в зале в 15:00.</div>
+          <div>Общий сбор команды в 16:00.</div>
+          <div>Молитва о мероприятии вместе с Петрозаводском.</div>
+          <div>Подготовить два зала и игровые столы.</div>
+          <div>Подготовить чай, кофе и печенье в двух точках.</div>
+          <div>Проверить музыку и медиа.</div>
+          <div>Подготовить микрофон для ведущего дискуссии.</div>
+          <div>Подготовить фотографа / медиаконтент.</div>
+          <div>Встретить гостей с 16:20.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="closing">
+      <blockquote>«Но Ной обрёл благодать пред очами Господа».</blockquote>
+      <cite>Бытие 6:8</cite>
+    </div>
+    <footer>МОСТ · Остановка 3 «Дверь закрыта» · План мероприятия и сценарий для команды · 28 ноября 2026</footer>
+  </main>
+</body>
+
+</html>
